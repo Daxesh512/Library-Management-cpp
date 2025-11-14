@@ -1,1 +1,2 @@
-# Library-Management-cpp
+# Library-Management
+A college project using OOPs
